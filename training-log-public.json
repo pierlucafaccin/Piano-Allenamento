@@ -304,5 +304,1055 @@
     "status": "done",
     "activityType": "active_rest",
     "distanceKmApprox": 6
+  },
+  "2026-11-17": {
+    "status": "partial",
+    "notes": "Upper A registrata a posteriori dalle note del telefono.",
+    "exercises": {
+      "db-bench": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "20",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "20",
+            "rpe": ""
+          },
+          {
+            "reps": "8",
+            "kg": "20",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "per_manubrio",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "cable-row": {
+        "performedSets": [
+          {
+            "reps": "15",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "15",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "15",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "15",
+            "kg": "10",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": "Braccio singolo: stesse ripetizioni e carico per entrambe le braccia"
+      },
+      "cable-fly": {
+        "performedSets": [
+          {
+            "reps": "12",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "12",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "10",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "per_lato",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "shoulder-multipower": {
+        "performedSets": [
+          {
+            "reps": "8",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "8",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "7",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "7",
+            "kg": "10",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "per_lato",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "face-pull": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "15",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "15",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "15",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "reverse-fly": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "5",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "5",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "5",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "per_manubrio",
+        "repUnit": "ripetizioni",
+        "note": ""
+      }
+    }
+  },
+  "2026-11-19": {
+    "exercises": {
+      "static-lunge-db": {
+        "performedSets": [
+          {
+            "reps": "8",
+            "kg": "12.5",
+            "rpe": ""
+          },
+          {
+            "reps": "8",
+            "kg": "12.5",
+            "rpe": ""
+          },
+          {
+            "reps": "8",
+            "kg": "12.5",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "per_manubrio",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "step-down": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "corpo_libero",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "lying-leg-curl-single": {
+        "performedSets": [
+          {
+            "reps": "12",
+            "kg": "10",
+            "rpe": "9"
+          },
+          {
+            "reps": "10",
+            "kg": "10",
+            "rpe": "10"
+          },
+          {
+            "reps": "10",
+            "kg": "10",
+            "rpe": "10"
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "cable-hip-abd-band": {
+        "performedSets": [
+          {
+            "reps": "35",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "35",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "secondi",
+        "note": ""
+      },
+      "bridge-iso-wall": {
+        "performedSets": [
+          {
+            "reps": "12",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "12",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "corpo_libero",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "single-glute-bridge-band": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "corpo_libero",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "tibialis-raises-loop": {
+        "performedSets": [
+          {
+            "reps": "18",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "18",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "corpo_libero",
+        "repUnit": "ripetizioni",
+        "note": ""
+      }
+    },
+    "status": "done",
+    "minutes": "67",
+    "rpe": "7",
+    "notes": "",
+    "coach": {
+      "startedAt": "2026-11-19T17:50:15.791Z",
+      "finishedAt": "2026-11-19T18:57:43.265Z",
+      "version": 1
+    }
+  },
+  "2026-11-20": {
+    "exercises": {
+      "fri-side-plank-star": {
+        "performedSets": [
+          {
+            "reps": "35",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "35",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "30",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "corpo_libero",
+        "repUnit": "secondi",
+        "note": ""
+      },
+      "fri-bird-dog": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "corpo_libero",
+        "repUnit": "ripetizioni",
+        "note": ""
+      }
+    },
+    "status": "done",
+    "minutes": "85",
+    "rpe": "3",
+    "notes": "",
+    "run": {
+      "runMinutes": "12",
+      "walkMinutes": "19",
+      "status": "done"
+    },
+    "coach": {
+      "startedAt": "2026-11-20T18:24:48.128Z",
+      "finishedAt": "2026-11-20T19:49:49.284Z",
+      "version": 1
+    }
+  },
+  "2026-11-23": {
+    "exercises": {
+      "box-squat": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "17.5",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "17.5",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "17.5",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "leg-press": {
+        "performedSets": [
+          {
+            "reps": "12",
+            "kg": "62",
+            "rpe": ""
+          },
+          {
+            "reps": "12",
+            "kg": "62",
+            "rpe": ""
+          },
+          {
+            "reps": "12",
+            "kg": "62",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "rdl-single": {
+        "performedSets": [
+          {
+            "reps": "8",
+            "kg": "7.5",
+            "rpe": ""
+          },
+          {
+            "reps": "8",
+            "kg": "7.5",
+            "rpe": ""
+          },
+          {
+            "reps": "8",
+            "kg": "7.5",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "calf-bent": {
+        "performedSets": [
+          {
+            "reps": "15",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "15",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "tibialis": {
+        "performedSets": [
+          {
+            "reps": "20",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "20",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "corpo_libero",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "side-plank": {
+        "performedSets": [
+          {
+            "reps": "35",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "35",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "35",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "corpo_libero",
+        "repUnit": "secondi",
+        "note": ""
+      }
+    },
+    "status": "done",
+    "minutes": "57",
+    "rpe": "7",
+    "notes": "",
+    "coach": {
+      "startedAt": "2026-11-23T18:04:53.533Z",
+      "finishedAt": "2026-11-23T19:02:19.819Z",
+      "version": 1
+    }
+  },
+  "2026-11-24": {
+    "status": "partial",
+    "notes": "Upper A registrata a posteriori. Settimana con martedì e venerdì invertiti.",
+    "exercises": {
+      "db-bench": {
+        "performedSets": [
+          {
+            "reps": "6",
+            "kg": "25",
+            "rpe": ""
+          },
+          {
+            "reps": "8",
+            "kg": "22.5",
+            "rpe": ""
+          },
+          {
+            "reps": "7",
+            "kg": "22.5",
+            "rpe": ""
+          },
+          {
+            "reps": "6",
+            "kg": "22.5",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "per_manubrio",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "cable-row": {
+        "performedSets": [
+          {
+            "reps": "12",
+            "kg": "12",
+            "rpe": ""
+          },
+          {
+            "reps": "12",
+            "kg": "12",
+            "rpe": ""
+          },
+          {
+            "reps": "12",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "12",
+            "kg": "10",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": "Braccio singolo: stesse ripetizioni e carico per entrambe le braccia"
+      },
+      "cable-fly": {
+        "performedSets": [
+          {
+            "reps": "12",
+            "kg": "12",
+            "rpe": ""
+          },
+          {
+            "reps": "12",
+            "kg": "12",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "10",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "per_lato",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "shoulder-multipower": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "8",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "8",
+            "kg": "10",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "per_lato",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "face-pull": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "17",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "17",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "17",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "reverse-fly": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "5",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "5",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "5",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "per_manubrio",
+        "repUnit": "ripetizioni",
+        "note": ""
+      }
+    }
+  },
+  "2026-11-26": {
+    "exercises": {
+      "static-lunge-db": {
+        "performedSets": [
+          {
+            "reps": "8",
+            "kg": "12.5",
+            "rpe": ""
+          },
+          {
+            "reps": "8",
+            "kg": "12.5",
+            "rpe": ""
+          },
+          {
+            "reps": "8",
+            "kg": "12.5",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "per_manubrio",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "step-down": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "corpo_libero",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "lying-leg-curl-single": {
+        "performedSets": [
+          {
+            "reps": "12",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "11",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "10",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "cable-hip-abd-band": {
+        "performedSets": [
+          {
+            "reps": "40",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "40",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "secondi",
+        "note": ""
+      },
+      "bridge-iso-wall": {
+        "performedSets": [
+          {
+            "reps": "12",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "12",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "corpo_libero",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "single-glute-bridge-band": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "corpo_libero",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "tibialis-raises-loop": {
+        "performedSets": [
+          {
+            "reps": "20",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "20",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "corpo_libero",
+        "repUnit": "ripetizioni",
+        "note": ""
+      }
+    },
+    "status": "done",
+    "minutes": "61",
+    "rpe": "8",
+    "notes": "",
+    "coach": {
+      "startedAt": "2026-11-26T11:50:50.612Z",
+      "finishedAt": "2026-11-26T12:51:39.842Z",
+      "version": 1
+    }
+  },
+  "2026-11-30": {
+    "exercises": {
+      "box-squat": {
+        "performedSets": [
+          {
+            "reps": "12",
+            "kg": "17.5",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "17.5",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "17.5",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "leg-press": {
+        "performedSets": [
+          {
+            "reps": "12",
+            "kg": "63",
+            "rpe": "10"
+          },
+          {
+            "reps": "12",
+            "kg": "63",
+            "rpe": "10"
+          },
+          {
+            "reps": "12",
+            "kg": "63",
+            "rpe": "10"
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "rdl-single": {
+        "performedSets": [
+          {
+            "reps": "9",
+            "kg": "8",
+            "rpe": ""
+          },
+          {
+            "reps": "9",
+            "kg": "8",
+            "rpe": ""
+          },
+          {
+            "reps": "9",
+            "kg": "8",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "calf-bent": {
+        "performedSets": [
+          {
+            "reps": "15",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "15",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "tibialis": {
+        "performedSets": [
+          {
+            "reps": "20",
+            "kg": "",
+            "rpe": ""
+          },
+          {
+            "reps": "20",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "corpo_libero",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "side-plank": {
+        "performedSets": [
+          {
+            "reps": "35",
+            "kg": "",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "corpo_libero",
+        "repUnit": "secondi",
+        "note": "Serie 2 e 3 non registrate correttamente (timer su un solo lato)"
+      }
+    },
+    "status": "done",
+    "minutes": "97",
+    "rpe": "6",
+    "notes": "",
+    "coach": {
+      "startedAt": "2026-11-30T17:39:20.358Z",
+      "finishedAt": "2026-11-30T19:16:46.383Z",
+      "version": 1
+    }
+  },
+  "2026-12-01": {
+    "status": "partial",
+    "notes": "Seduta divisa: palestra a pranzo, corsa dopo il lavoro.",
+    "exercises": {
+      "db-bench": {
+        "performedSets": [
+          {
+            "reps": "8",
+            "kg": "25",
+            "rpe": ""
+          },
+          {
+            "reps": "6",
+            "kg": "25",
+            "rpe": ""
+          },
+          {
+            "reps": "8",
+            "kg": "22.5",
+            "rpe": ""
+          },
+          {
+            "reps": "6",
+            "kg": "22.5",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "per_manubrio",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "cable-row": {
+        "performedSets": [
+          {
+            "reps": "12",
+            "kg": "12",
+            "rpe": ""
+          },
+          {
+            "reps": "12",
+            "kg": "12",
+            "rpe": ""
+          },
+          {
+            "reps": "12",
+            "kg": "10",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": "Braccio singolo: stesse ripetizioni e carico per entrambe le braccia"
+      },
+      "cable-fly": {
+        "performedSets": [
+          {
+            "reps": "12",
+            "kg": "12",
+            "rpe": ""
+          },
+          {
+            "reps": "12",
+            "kg": "12",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "12",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "per_lato",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "shoulder-multipower": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "9",
+            "kg": "10",
+            "rpe": ""
+          },
+          {
+            "reps": "7",
+            "kg": "10",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "per_lato",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "face-pull": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "17",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "17",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "17",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "macchina",
+        "repUnit": "ripetizioni",
+        "note": ""
+      },
+      "reverse-fly": {
+        "performedSets": [
+          {
+            "reps": "10",
+            "kg": "5",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "5",
+            "rpe": ""
+          },
+          {
+            "reps": "10",
+            "kg": "5",
+            "rpe": ""
+          }
+        ],
+        "loadUnit": "per_manubrio",
+        "repUnit": "ripetizioni",
+        "note": ""
+      }
+    }
   }
 }
