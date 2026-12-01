@@ -93,6 +93,7 @@ body.coach-open{overflow:hidden}
 /* Tenute a tempo */
 .coach-hold{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 0}
 .coach-hold-side{font-size:15px;color:var(--muted)}
+.coach-hold-side.switch{color:var(--amber);font-weight:750;font-size:17px}
 .coach-hold-num{font-size:clamp(88px,30vw,150px);font-weight:800;letter-spacing:-.06em;line-height:1;font-variant-numeric:tabular-nums}
 
 /* Recupero: lo schermo intero è una vasca che si svuota */
@@ -153,3 +154,4 @@ html{touch-action:manipulation}
 .coach,.coach *,.coach-resume,.coach-resume *{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .coach button,.coach-rest,.coach-hold,.coach-run-num,.coach-setno{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .coach-stepper input{-webkit-user-select:text;user-select:text}
+.coach-hold .coach-row .coach-go{flex:1;max-width:420px}

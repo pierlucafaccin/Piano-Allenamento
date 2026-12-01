@@ -140,7 +140,7 @@
         <label class="tracker-full-label">Note generali della seduta<textarea id="tracker-notes" rows="3" maxlength="10000" placeholder="Ripetizioni, sensazioni, esercizi svolti, dolore, osservazioni...">${ESC(log.notes||'')}</textarea></label>
         <div class="tracker-save-actions"><button type="submit" class="btn btn-mint">Salva W${week} · ${WEEKDAYS[KEYS.indexOf(day)]}</button><span id="tracker-save-message" role="status" aria-live="polite"></span></div>
       </form></section><aside class="tracker-comparison"><div class="tracker-compare-card"><div class="eyebrow">CONFRONTO SETTIMANALE</div>${dropdownForExercise(exercises)}</div>
-      <div class="tracker-compare-card"><h3>Riepilogo progressi</h3>${weekSummary(day)}<div class="tracker-export-buttons"><button type="button" class="btn btn-outline btn-sm" id="tracker-export">Esporta diario JSON</button><label class="btn btn-outline btn-sm tracker-import-label">Importa JSON<input type="file" id="tracker-import" accept=".json,application/json" hidden></label></div><p class="tracker-small-print">L'importazione chiede conferma prima di sostituire annotazioni con la stessa data.</p></div></aside></div>`;
+      <div class="tracker-compare-card"><h3>Riepilogo progressi</h3>${weekSummary(day)}<div class="tracker-export-buttons"><button type="button" class="btn btn-outline btn-sm" id="tracker-export">Esporta diario JSON</button><label class="btn btn-outline btn-sm tracker-import-label">Importa JSON<input type="file" id="tracker-import" accept=".json,application/json" hidden></label></div><p class="tracker-small-print">L'importazione unisce le giornate già presenti: non cancella serie, note o corse registrate.</p></div></aside></div>`;
     root.innerHTML=form;
     root.querySelector('#tracker-form').addEventListener('submit',saveFromForm);
     root.querySelector('#tracker-import').addEventListener('change',importJson);
@@ -186,6 +186,21 @@
     const payload=JSON.stringify(data(),null,2);const blob=new Blob([payload],{type:'application/json;charset=utf-8'});
     const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='piano-allenamento-diario-'+today()+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
   }
+  /* Unisce senza perdere nulla: esercizi per id, campi vuoti non cancellano quelli esistenti, lo stato non peggiora. */
+  function mergeEntries(current,incoming) {
+    const rank={skipped:0,partial:1,done:2},out={};
+    for(const [d,imp] of Object.entries(incoming)){
+      const old=current[d];if(!old){out[d]=imp;continue;}
+      const m={...old};
+      for(const [k,v] of Object.entries(imp)){if(k==='exercises'||k==='notes'||k==='status')continue;if(v!==''&&v!==null&&v!==undefined)m[k]=v&&typeof v==='object'&&!Array.isArray(v)&&old[k]&&typeof old[k]==='object'?{...old[k],...v}:v;}
+      m.exercises={...(old.exercises||{}),...(imp.exercises||{})};
+      m.status=(rank[imp.status]??0)>(rank[old.status]??0)?imp.status:old.status;
+      const n1=String(old.notes||'').trim(),n2=String(imp.notes||'').trim();
+      m.notes=!n2||n1.includes(n2)?n1:!n1?n2:`${n1}\n${n2}`;
+      out[d]=m;
+    }
+    return out;
+  }
   async function importJson(e) {
     const f=e.target.files?.[0];if(!f)return;
     try {
@@ -194,8 +209,9 @@
       if(!content||Array.isArray(content)||typeof content!=='object')throw Error('Formato diario non valido.');
       const entries=Object.fromEntries(Object.entries(content).filter(([date,log])=>/^20\d\d-\d\d-\d\d$/.test(date)&&log&&!Array.isArray(log)&&typeof log==='object'&&['done','partial','skipped'].includes(log.status)));
       if(!Object.keys(entries).length)throw Error('Nessuna registrazione di allenamento valida trovata.');
-      if(!window.confirm(`Importare ${Object.keys(entries).length} giornate? Le date già presenti nel diario verranno sostituite.`))return;
-      await api.importEntries(entries);dirty=false;render();window.alert('Diario importato. Le annotazioni sono ora disponibili su questo dispositivo.');
+      const current=data(),clash=Object.keys(entries).filter(d=>current[d]).length;
+      if(!window.confirm(`Importare ${Object.keys(entries).length} giornate?${clash?` ${clash} sono già nel diario: verranno unite, con le serie importate che sostituiscono solo quelle degli stessi esercizi.`:''}`))return;
+      await api.importEntries(mergeEntries(current,entries));dirty=false;render();window.alert('Diario importato. Le annotazioni sono ora disponibili su questo dispositivo.');
     } catch(err){window.alert('Importazione non riuscita: '+err.message);} finally{e.target.value='';}
   }
   function canDiscard(){return !dirty||window.confirm('Ci sono modifiche non salvate nella seduta. Vuoi scartarle?');}

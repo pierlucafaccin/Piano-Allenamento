@@ -70,7 +70,7 @@
     const p = {
       sets: Number(t.match(/(\d+)\s*(?:×|serie)/)?.[1]) || 3,
       repMin: null, repMax: null, secMin: null, secMax: null, timed: false,
-      perSide: /per lato/i.test(e.sets || ''), rpe: rpe ? rangeOf(rpe) : null,
+      perSide: /per lato/i.test(e.sets || '') || /side plank|copenhagen plank/i.test(e.name), rpe: rpe ? rangeOf(rpe) : null,
       rest: rMax ?? 60, restText: rest || '—', restKnown: rMax !== null,
       paired: /coppia/i.test(rest), tentative: seg.tentative, label: seg.text, hint: ''
     };
@@ -191,8 +191,9 @@
     const rehabItems = d.rehab?.length === 1 && /luned/i.test(d.rehab[0]) && plan.schedule?.mon?.rehab?.length ? plan.schedule.mon.rehab : d.rehab;
     const rehab = rehabItems?.length ? [{type: 'list', key: 'rehab', title: 'Riabilitazione e stabilità', items: rehabItems}] : [];
     const run = (day === 'tue' || day === 'fri') && w >= 1 && w <= 8 ? [{type: 'run', key: 'run', title: 'Tapis roulant'}] : [];
+    // Ordine della scheda: il rehab viene dopo gli esercizi (lunedì: subito dopo il Side Plank).
     if (day === 'fri') steps.push(...run, ...ex, ...rehab);
-    else steps.push(...rehab, ...ex, ...run);
+    else steps.push(...ex, ...rehab, ...run);
     if (d.kind === 'rest') steps.push({type: 'walk', key: 'walk', title: 'Camminata e mobilità'});
     if (d.cooldown?.length) steps.push({type: 'list', key: 'cooldown', title: 'Defaticamento', items: d.cooldown});
     steps.push({type: 'summary', key: 'summary', title: 'Chiudi la seduta'});
@@ -431,9 +432,11 @@
     const t = S.timed;
     if (t && t.id === step().id) {
       return `<div class="coach-hold">
-        <div class="coach-hold-side" data-live="hold-side">${p.perSide ? (t.side === 1 ? 'Primo lato' : 'Secondo lato') : 'Tieni'}</div>
+        <div class="coach-hold-side ${t.switching ? 'switch' : ''}" data-live="hold-side">${t.switching ? 'Cambia lato: tocca al secondo' : p.perSide ? (t.side === 1 ? 'Primo lato' : 'Secondo lato') : 'Tieni'}</div>
         <div class="coach-hold-num" data-live="hold">${t.prep ? '' : clock(t.target)}</div>
-        <div class="coach-row center"><button type="button" class="btn btn-outline" data-act="holdstop">Ho finito</button><button type="button" class="btn btn-outline" data-act="holdcancel">Annulla</button></div>
+        ${t.switching ? `<div class="coach-row center"><button type="button" class="coach-go" data-act="switchgo">Sono pronto</button></div>
+        <div class="coach-row center"><button type="button" class="btn btn-outline" data-act="switchmore">+15 s per sistemarmi</button></div>` :
+        `<div class="coach-row center"><button type="button" class="btn btn-outline" data-act="holdstop">Ho finito</button><button type="button" class="btn btn-outline" data-act="holdcancel">Annulla</button></div>`}
       </div>`;
     }
     return `<div class="coach-steppers"><div class="coach-stepper"><span class="coach-stepper-label">Secondi${p.perSide ? ' per lato' : ''}${p.secMax && p.secMax !== p.secMin ? ` (${p.secMin}–${p.secMax})` : ''}</span>
@@ -666,6 +669,8 @@
         beep(660, 90); persist(); render(); return;
       }
       case 'holdstop': finishHold(true); return;
+      case 'switchgo': if (S.timed?.switching) { S.timed.startsAt = Math.min(S.timed.startsAt, Date.now() + 3000); persist(); } return;
+      case 'switchmore': if (S.timed?.switching) { S.timed.startsAt += 15000; persist(); tick(); } return;
       case 'holdcancel': S.timed = null; persist(); render(); return;
       case 'rest-15': S.rest.endsAt -= 15000; S.rest.total = Math.max(S.rest.total - 15, 1); tick(); return;
       case 'rest+15': S.rest.endsAt += 15000; S.rest.total += 15; tick(); return;
@@ -688,12 +693,16 @@
       }
     }
   }
+  /* Tempo per cambiare lato: con il cavo serve staccare e riattaccare la cavigliera. */
+  function switchSeconds(e) { return /cavo|cavigliera|elastico|band/i.test(e?.name || '') ? 30 : 12; }
   function finishHold(early) {
     const t = S.timed; if (!t) return;
     const held = t.prep ? 0 : Math.min(t.target, Math.round((Date.now() - t.startsAt) / 1000));
     t.sides.push(early ? held : t.target);
     if (t.perSide && t.side === 1) {
-      t.side = 2; t.prep = true; t.startsAt = Date.now() + 5000; say('Cambia lato'); beep(660, 90, 2); persist(); render(); return;
+      const sw = switchSeconds(exById(t.id));
+      t.side = 2; t.prep = true; t.switching = true; t.startsAt = Date.now() + sw * 1000;
+      say(`Cambia lato. Hai ${sw} secondi.`); beep(660, 90, 2); buzz([150, 80, 150]); persist(); render(); return;
     }
     const value = Math.min(...t.sides);
     S.timed = null;
@@ -737,9 +746,9 @@
       const t = S.timed, now = Date.now();
       if (t.prep) {
         const c = Math.ceil((t.startsAt - now) / 1000);
-        setLive('hold', c > 0 ? String(c) : 'Via');
-        if (c !== t.lastC) { t.lastC = c; if (c > 0) beep(660, 80); }
-        if (now >= t.startsAt) { t.prep = false; beep(990, 160); buzz(120); }
+        setLive('hold', c > 3 ? clock(c) : c > 0 ? String(c) : 'Via');
+        if (c !== t.lastC) { t.lastC = c; if (c > 0 && c <= 3) beep(660, 80); if (t.switching && c === 3) say('Pronto'); }
+        if (now >= t.startsAt) { t.prep = false; const wasSwitching = t.switching; t.switching = false; beep(990, 160); buzz(120); if (wasSwitching) render(); }
       } else {
         const left = t.target - (now - t.startsAt) / 1000;
         setLive('hold', clock(Math.ceil(left)));
