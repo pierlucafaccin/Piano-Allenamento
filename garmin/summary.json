@@ -1,15 +1,23 @@
 {
   "available": true,
-  "lastPull": "2026-12-04T06:12:05",
-  "totalActivities": 128,
+  "lastPull": "2026-12-06T14:36:11",
+  "totalActivities": 129,
   "weekly": {
-    "runs": 1,
-    "runKm": 4.0,
+    "runs": 2,
+    "runKm": 8.36,
     "gym": 0,
     "ride": 0,
     "other": 0
   },
   "recent": [
+    {
+      "date": "2026-12-05",
+      "name": "Corsa su tapis roulant",
+      "sport": "run",
+      "km": 4.36,
+      "min": 21.0,
+      "hr": 161.0
+    },
     {
       "date": "2026-12-01",
       "name": "Corsa su tapis roulant",
@@ -49,30 +57,22 @@
       "km": 0.0,
       "min": 40.0,
       "hr": 143.0
-    },
-    {
-      "date": "2026-10-08",
-      "name": "Corsa su tapis roulant",
-      "sport": "run",
-      "km": 7.0,
-      "min": 38.8,
-      "hr": 148.0
     }
   ],
   "metrics": {
     "rhr": {
-      "value": 56,
-      "date": "2026-12-04"
+      "value": 53,
+      "date": "2026-12-06"
     },
     "sleep": {
-      "value": 6.4,
-      "date": "2026-12-04"
+      "value": 7.4,
+      "date": "2026-12-06"
     },
     "hrv": {
-      "value": 53,
-      "date": "2026-12-04"
+      "value": 59,
+      "date": "2026-12-06"
     }
   },
   "dashboardBuilt": true,
-  "publishedAt": "2026-12-04T06:12:06+00:00"
+  "publishedAt": "2026-12-06T14:36:11+00:00"
 }
