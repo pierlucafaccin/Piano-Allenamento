@@ -1,10 +1,10 @@
 {
   "available": true,
-  "lastPull": "2026-12-06T14:36:11",
+  "lastPull": "2026-12-07T17:23:45",
   "totalActivities": 129,
   "weekly": {
-    "runs": 2,
-    "runKm": 8.36,
+    "runs": 0,
+    "runKm": 0.0,
     "gym": 0,
     "ride": 0,
     "other": 0
@@ -62,17 +62,17 @@
   "metrics": {
     "rhr": {
       "value": 53,
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     },
     "sleep": {
-      "value": 7.4,
-      "date": "2026-12-06"
+      "value": 6.7,
+      "date": "2026-12-07"
     },
     "hrv": {
-      "value": 59,
-      "date": "2026-12-06"
+      "value": 55,
+      "date": "2026-12-07"
     }
   },
   "dashboardBuilt": true,
-  "publishedAt": "2026-12-06T14:36:11+00:00"
+  "publishedAt": "2026-12-07T17:23:45+00:00"
 }
