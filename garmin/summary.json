@@ -1,6 +1,6 @@
 {
   "available": true,
-  "lastPull": "2026-12-16T16:12:10",
+  "lastPull": "2026-12-17T11:50:16",
   "totalActivities": 132,
   "weekly": {
     "runs": 1,
@@ -62,17 +62,17 @@
   "metrics": {
     "rhr": {
       "value": 54,
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     },
     "sleep": {
-      "value": 6.6,
-      "date": "2026-12-16"
+      "value": 8.3,
+      "date": "2026-12-17"
     },
     "hrv": {
-      "value": 66,
-      "date": "2026-12-16"
+      "value": 62,
+      "date": "2026-12-17"
     }
   },
   "dashboardBuilt": true,
-  "publishedAt": "2026-12-16T16:12:10+00:00"
+  "publishedAt": "2026-12-17T11:50:17+00:00"
 }
