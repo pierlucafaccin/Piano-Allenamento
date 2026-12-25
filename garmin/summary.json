@@ -1,15 +1,23 @@
 {
   "available": true,
-  "lastPull": "2026-12-24T12:42:08",
-  "totalActivities": 134,
+  "lastPull": "2026-12-25T12:28:54",
+  "totalActivities": 135,
   "weekly": {
-    "runs": 1,
-    "runKm": 4.17,
+    "runs": 2,
+    "runKm": 10.89,
     "gym": 0,
     "ride": 0,
     "other": 0
   },
   "recent": [
+    {
+      "date": "2026-12-24",
+      "name": "Valdagno Corsa",
+      "sport": "run",
+      "km": 6.72,
+      "min": 40.0,
+      "hr": 151.0
+    },
     {
       "date": "2026-12-22",
       "name": "Corsa su tapis roulant",
@@ -49,30 +57,22 @@
       "km": 4.09,
       "min": 20.0,
       "hr": 170.0
-    },
-    {
-      "date": "2026-12-05",
-      "name": "Corsa su tapis roulant",
-      "sport": "run",
-      "km": 4.36,
-      "min": 21.0,
-      "hr": 161.0
     }
   ],
   "metrics": {
     "rhr": {
-      "value": 51,
-      "date": "2026-12-24"
+      "value": 52,
+      "date": "2026-12-25"
     },
     "sleep": {
-      "value": 8.1,
-      "date": "2026-12-24"
+      "value": 6.2,
+      "date": "2026-12-25"
     },
     "hrv": {
-      "value": 72,
-      "date": "2026-12-24"
+      "value": 70,
+      "date": "2026-12-25"
     }
   },
   "dashboardBuilt": true,
-  "publishedAt": "2026-12-24T12:42:08+00:00"
+  "publishedAt": "2026-12-25T12:28:54+00:00"
 }
