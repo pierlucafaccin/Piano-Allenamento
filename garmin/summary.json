@@ -1,15 +1,23 @@
 {
   "available": true,
-  "lastPull": "2026-12-25T12:28:54",
-  "totalActivities": 135,
+  "lastPull": "2026-12-26T11:50:08",
+  "totalActivities": 136,
   "weekly": {
-    "runs": 2,
-    "runKm": 10.89,
+    "runs": 3,
+    "runKm": 18.2,
     "gym": 0,
     "ride": 0,
     "other": 0
   },
   "recent": [
+    {
+      "date": "2026-12-26",
+      "name": "Valdagno - Easy Run 40' – A sensazione",
+      "sport": "run",
+      "km": 7.31,
+      "min": 42.1,
+      "hr": 159.0
+    },
     {
       "date": "2026-12-24",
       "name": "Valdagno Corsa",
@@ -49,30 +57,22 @@
       "km": 4.24,
       "min": 20.0,
       "hr": 157.0
-    },
-    {
-      "date": "2026-12-08",
-      "name": "Valdagno Corsa",
-      "sport": "run",
-      "km": 4.09,
-      "min": 20.0,
-      "hr": 170.0
     }
   ],
   "metrics": {
     "rhr": {
       "value": 52,
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "sleep": {
-      "value": 6.2,
-      "date": "2026-12-25"
+      "value": 7.5,
+      "date": "2026-12-26"
     },
     "hrv": {
-      "value": 70,
-      "date": "2026-12-25"
+      "value": 55,
+      "date": "2026-12-26"
     }
   },
   "dashboardBuilt": true,
-  "publishedAt": "2026-12-25T12:28:54+00:00"
+  "publishedAt": "2026-12-26T11:50:08+00:00"
 }
