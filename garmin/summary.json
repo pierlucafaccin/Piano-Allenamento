@@ -1,15 +1,23 @@
 {
   "available": true,
-  "lastPull": "2026-12-26T11:50:08",
-  "totalActivities": 136,
+  "lastPull": "2026-12-27T11:57:07",
+  "totalActivities": 137,
   "weekly": {
     "runs": 3,
     "runKm": 18.2,
     "gym": 0,
     "ride": 0,
-    "other": 0
+    "other": 1
   },
   "recent": [
+    {
+      "date": "2026-12-27",
+      "name": "Lavarone Ski Sci",
+      "sport": "other",
+      "km": 32.46,
+      "min": 197.3,
+      "hr": 94.0
+    },
     {
       "date": "2026-12-26",
       "name": "Valdagno - Easy Run 40' – A sensazione",
@@ -49,30 +57,22 @@
       "km": 3.3,
       "min": 20.0,
       "hr": 150.0
-    },
-    {
-      "date": "2026-12-11",
-      "name": "Corsa su tapis roulant",
-      "sport": "run",
-      "km": 4.24,
-      "min": 20.0,
-      "hr": 157.0
     }
   ],
   "metrics": {
     "rhr": {
-      "value": 52,
-      "date": "2026-12-26"
+      "value": 54,
+      "date": "2026-12-27"
     },
     "sleep": {
-      "value": 7.5,
-      "date": "2026-12-26"
+      "value": 6.5,
+      "date": "2026-12-27"
     },
     "hrv": {
-      "value": 55,
-      "date": "2026-12-26"
+      "value": 59,
+      "date": "2026-12-27"
     }
   },
   "dashboardBuilt": true,
-  "publishedAt": "2026-12-26T11:50:08+00:00"
+  "publishedAt": "2026-12-27T11:57:07+00:00"
 }
