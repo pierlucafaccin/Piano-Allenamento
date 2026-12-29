@@ -1,15 +1,23 @@
 {
   "available": true,
-  "lastPull": "2026-12-28T14:41:18",
-  "totalActivities": 137,
+  "lastPull": "2026-12-29T13:49:07",
+  "totalActivities": 138,
   "weekly": {
-    "runs": 0,
-    "runKm": 0.0,
+    "runs": 1,
+    "runKm": 7.38,
     "gym": 0,
     "ride": 0,
     "other": 0
   },
   "recent": [
+    {
+      "date": "2026-12-29",
+      "name": "Valdagno Corsa",
+      "sport": "run",
+      "km": 7.38,
+      "min": 45.0,
+      "hr": 154.0
+    },
     {
       "date": "2026-12-27",
       "name": "Lavarone Ski Sci",
@@ -49,30 +57,22 @@
       "km": 3.67,
       "min": 22.0,
       "hr": 147.0
-    },
-    {
-      "date": "2026-12-15",
-      "name": "Corsa su tapis roulant",
-      "sport": "run",
-      "km": 3.3,
-      "min": 20.0,
-      "hr": 150.0
     }
   ],
   "metrics": {
     "rhr": {
-      "value": 50,
-      "date": "2026-12-28"
+      "value": 51,
+      "date": "2026-12-29"
     },
     "sleep": {
-      "value": 5.3,
-      "date": "2026-12-28"
+      "value": 7.0,
+      "date": "2026-12-29"
     },
     "hrv": {
-      "value": 72,
-      "date": "2026-12-28"
+      "value": 66,
+      "date": "2026-12-29"
     }
   },
   "dashboardBuilt": true,
-  "publishedAt": "2026-12-28T14:41:18+00:00"
+  "publishedAt": "2026-12-29T13:49:08+00:00"
 }
